@@ -1,0 +1,3 @@
+<resources>
+    <string name="service_description">Sends you to the home screen when you open an app you chose to block. Does not read your screen or send any data.</string>
+</resources>
